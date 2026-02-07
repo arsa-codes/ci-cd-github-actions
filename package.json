@@ -1,0 +1,9 @@
+{
+  "name": "ci-cd-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Building project...' && mkdir dist && touch dist/app.js",
+    "test": "echo 'Running tests...' && exit 0",
+    "lint": "echo 'Linting code...' && exit 0"
+  }
+}
